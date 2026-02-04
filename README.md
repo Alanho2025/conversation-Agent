@@ -70,7 +70,6 @@ graph TD
 
 ## 🚀 How to Use
 
-### For Beginners
 1.  **Open the App:** You will see the main dashboard.
 2.  **Upload Materials (Optional):** 
     *   Drag your **CV (PDF)** into the "Your CV" box.
@@ -81,10 +80,6 @@ graph TD
 5.  **Speak:** Say "Hello" to start. The AI will interview you based on your files.
 6.  **Review:** Use the **Transcript** button (bottom right) to see what was said.
 
-### For HR Professionals evaluating this tool
-*   **Test the Parsing:** Upload a real (anonymized) resume to see how the AI picks up on specific skills.
-*   **Test the Persona:** Notice how the *Recruiter* persona asks about "Why us?" whereas the *Hiring Manager* asks "How did you solve X problem?".
-*   **Check Latency:** Observe how quickly the AI interprets speech and interrupts naturally if you cut it off.
 
 ---
 
@@ -132,6 +127,6 @@ To run this project locally on your machine:
 
 ---
 
-**Author:** [Your Name]  
+**Author:** Alan Ho
 *Frontend Engineer & AI Enthusiast*  
 *Built with ❤️ using Google Gemini API*
