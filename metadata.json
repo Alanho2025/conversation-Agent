@@ -1,0 +1,7 @@
+{
+  "name": "Ace: AI Interview Coach",
+  "description": "Real-time English speaking practice and mock job interview simulation using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
